@@ -51,7 +51,7 @@ This mod provides APIs and tutorials for creating add-on mods.
 <details>
 <summary><strong>Click to expand / collapse the license</strong></summary>
 
-This mod uses a custom license and is **not** a standard open-source license. See [LICENSE](LICENSE) for the full terms.
+This mod uses a custom license and is **not** a standard open-source license. See [LICENSE](LICENSE.md) for the full terms.
 
 - **Distribution**: Free redistribution is allowed, but **selling for profit is prohibited**.
 - **Code, effects/animations, sound effects**: You are welcome to use them. Attribution is appreciated but not required.
