@@ -33,11 +33,6 @@ Adds a large number of units, mechanics, maps, game modes, and more.
 
 [![Changelog](https://img.shields.io/badge/更新日志-00BF96?style=social&logo=github&logoColor=808080)](https://github.com/qiqi-owo/RW-mod-Starbreach/releases/tag/changelog)
 
-### If you have trouble downloading, try:
-
-- [Mirror 1](https://ghproxy.link/)
-- [Mirror 2](https://ghproxy.net/)
-
 ## Installation
 
 1. Download the `.rwmod` file
