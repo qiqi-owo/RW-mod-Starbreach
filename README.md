@@ -1,11 +1,24 @@
-简体中文 | [English](README.en.md)
+<h1 align="center">RW-mod-Starbreach</h1>
 
-# RW-mod-Starbreach
-[![Downloads](https://img.shields.io/github/downloads/qiqi-owo/RW-mod-Starbreach/total.svg?style=flat-square&color=2da44e&logo=github)](https://github.com/qiqi-owo/RW-mod-Starbreach/releases/latest)
-[![Release](https://img.shields.io/github/v/release/qiqi-owo/RW-mod-Starbreach?style=flat-square&color=blue&logo=github)](https://github.com/qiqi-owo/RW-mod-Starbreach/releases/latest)
-[![Issues](https://img.shields.io/github/issues-raw/qiqi-owo/RW-mod-Starbreach?style=flat-square&color=orange&logo=github)](https://github.com/qiqi-owo/RW-mod-Starbreach/issues)
+<p align="center">铁锈战争 Mod | 群星之争 Starbreach</p>
 
-> 铁锈战争 Mod | 群星之争 Starbreach
+<div align="center">
+  <img alt="Starbreach Logo" src="./assets/logo.png" width="120">
+</div>
+
+<div align="center">
+  <a href="https://github.com/qiqi-owo/RW-mod-Starbreach/releases/latest">
+    <img alt="Downloads" src="https://img.shields.io/github/downloads/qiqi-owo/RW-mod-Starbreach/total.svg?style=flat-square&color=2da44e&logo=github">
+  </a>
+  <a href="https://github.com/qiqi-owo/RW-mod-Starbreach/releases/latest">
+    <img alt="Release" src="https://img.shields.io/github/v/release/qiqi-owo/RW-mod-Starbreach?style=flat-square&color=blue&logo=github">
+  </a>
+  <a href="https://github.com/qiqi-owo/RW-mod-Starbreach/issues">
+    <img alt="Issues" src="https://img.shields.io/github/issues-raw/qiqi-owo/RW-mod-Starbreach?style=flat-square&color=orange&logo=github">
+  </a>
+</div>
+
+<p align="center">🇨🇳 简体中文 | 🇺🇸 <a href="./README.en.md">English</a></p>
 
 ## 简介
 
