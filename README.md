@@ -1,3 +1,5 @@
+简体中文 | [English](README.en.md)
+
 # RW-mod-Starbreach
 [![Downloads](https://img.shields.io/github/downloads/qiqi-owo/RW-mod-Starbreach/total.svg?style=flat-square&color=2da44e&logo=github)](https://github.com/qiqi-owo/RW-mod-Starbreach/releases/latest)
 [![Release](https://img.shields.io/github/v/release/qiqi-owo/RW-mod-Starbreach?style=flat-square&color=blue&logo=github)](https://github.com/qiqi-owo/RW-mod-Starbreach/releases/latest)
@@ -15,6 +17,8 @@
 |---|---|
 | Rusted Warfare 1.15p11+ | 前往 [Releases 最新版](https://github.com/qiqi-owo/RW-mod-Starbreach/releases/latest) |
 
+[![更新日志](https://img.shields.io/badge/更新日志-00BF96?style=social&logo=github&logoColor=808080)](https://github.com/qiqi-owo/RW-mod-Starbreach/releases/tag/changelog)
+
 ### 若下载时出现困难，可尝试：
 
 - [分流站1](https://ghproxy.link/)
@@ -26,10 +30,6 @@
 2. 放到铁锈战争 Mods 文件夹
 3. 启动游戏，在 Mod 菜单中启用并重载数据
 
-## 更新日志
-
-见 [changelog](https://github.com/qiqi-owo/RW-mod-Starbreach/releases/tag/changelog)
-
 ## 说明
 
 - 适用游戏版本：Rusted Warfare 1.15+
@@ -37,17 +37,19 @@
 - 协助创作：一般通过
 - 反馈：可在本仓库 [Issues](https://github.com/qiqi-owo/RW-mod-Starbreach/issues) 提交
 
-## 社区
+## MOD 社区
 
-- ᑫᑫ 交流群: 1124701816
-- ᑫᑫ bug反馈群: 1017942755
-- 讨论区: [Discussions](https://github.com/qiqi-owo/RW-mod-Starbreach/discussions)
+- QQ 交流群：[1124701816][qq-group]
+- QQ Bug 反馈群：[1017942755][qq-bug]
+
+[qq-group]: https://qun.qq.com/universal-share/share?ac=1&authKey=GkDqMRbEsyAfvlnpgtPRvBkCKSiFFqyvVL%2Fu6OXpKBbUONpCnBR9oGHm%2Fc3uDBZS&busi_data=eyJncm91cENvZGUiOiIxMTI0NzAxODE2IiwidG9rZW4iOiJIUy9BMG9VRmloNFNxTjJkYXRPdDJ5emFxOENPTE9SQW5kbW1mRStxR2hyajJjL3I2L2QvS3dRYWsxMDdtcktWIiwidWluIjoiMTU2MTY1OTA1MyJ9&data=xS_N2IbUhkM7r9QdSlelJBSSYNKiXnhsccJiVB2Qv84SrS3fqXarSU8g2CkRlg35Cjoh0HQz7B91obRDWEpMoQ&svctype=4&tempid=h5_group_info
+[qq-bug]: https://qun.qq.com/universal-share/share?ac=1&authKey=pRVdc0bH8NT4TJF%2FS5xh0%2FDOSumVguIZHCFZiA7cU21hS6DBKyDT9v1AKrhtLbwD&busi_data=eyJncm91cENvZGUiOiIxMDE3OTQyNzU1IiwidG9rZW4iOiJKRSs1NnBrQ1NsOFJ5Z2JFOHZYV1JidXVqZC9xQ2g1N2lvUU1rWWhBb3R2anh4ZkFxQ1dyZVNZa1dxdnEySDNmIiwidWluIjoiMTU2MTY1OTA1MyJ9&data=Jz1dMCSrykfXQkKD6sFsspllK_zuSAKFw5BKHft2HrXkT7mtkRf6rw8NUhekSms8NAJzHhdPzlCmFwPzLsqhRA&svctype=4&tempid=h5_group_info
 
 ## DLC 阵营制作教程
 
 本 Mod 提供接口与教程，可制作附属 Mod。
 
-[Download dlc-tutorial](https://github.com/qiqi-owo/RW-mod-Starbreach/releases/tag/dlc-tutorial) 
+[下载 dlc-tutorial](https://github.com/qiqi-owo/RW-mod-Starbreach/releases/tag/dlc-tutorial) 
 
 ## 授权协议
 
