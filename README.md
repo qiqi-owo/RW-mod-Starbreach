@@ -7,7 +7,6 @@
 </div>
 
 <div align="center">
-<div align="center">
   <a href="https://github.com/qiqi-owo/RW-mod-Starbreach/releases/latest">
     <img alt="Downloads" src="https://img.shields.io/github/downloads/qiqi-owo/RW-mod-Starbreach/total.svg?style=flat-square&color=2da44e&logo=github">
   </a>
