@@ -7,14 +7,16 @@
 </div>
 
 <div align="center">
+<div align="center">
   <a href="https://github.com/qiqi-owo/RW-mod-Starbreach/releases/latest">
     <img alt="Downloads" src="https://img.shields.io/github/downloads/qiqi-owo/RW-mod-Starbreach/total.svg?style=flat-square&color=2da44e&logo=github">
   </a>
-  <a href="https://github.com/qiqi-owo/RW-mod-Starbreach/releases/latest">
-    <img alt="Release" src="https://img.shields.io/github/v/release/qiqi-owo/RW-mod-Starbreach?style=flat-square&color=blue&logo=github">
-  </a>
+  <br>
   <a href="https://github.com/qiqi-owo/RW-mod-Starbreach/issues">
     <img alt="Issues" src="https://img.shields.io/github/issues-raw/qiqi-owo/RW-mod-Starbreach?style=flat-square&color=orange&logo=github">
+  </a>
+  <a href="https://github.com/qiqi-owo/RW-mod-Starbreach/releases/latest">
+    <img alt="Release" src="https://img.shields.io/github/v/release/qiqi-owo/RW-mod-Starbreach?style=flat-square&color=blue&logo=github">
   </a>
 </div>
 
