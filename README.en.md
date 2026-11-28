@@ -1,11 +1,25 @@
-[简体中文](./README.md) | **English**
+<h1 align="center">RW-mod-Starbreach</h1>
 
-# RW-mod-Starbreach
-[![Downloads](https://img.shields.io/github/downloads/qiqi-owo/RW-mod-Starbreach/total.svg?style=flat-square&color=2da44e&logo=github)](https://github.com/qiqi-owo/RW-mod-Starbreach/releases/latest)
-[![Release](https://img.shields.io/github/v/release/qiqi-owo/RW-mod-Starbreach?style=flat-square&color=blue&logo=github)](https://github.com/qiqi-owo/RW-mod-Starbreach/releases/latest)
-[![Issues](https://img.shields.io/github/issues-raw/qiqi-owo/RW-mod-Starbreach?style=flat-square&color=orange&logo=github)](https://github.com/qiqi-owo/RW-mod-Starbreach/issues)
+<p align="center">A Rusted Warfare Mod | Starbreach</p>
 
-> A Rusted Warfare mod | Starbreach
+<div align="center">
+  <img alt="Starbreach Logo" src="./assets/Logo.png" width="120">
+</div>
+
+<div align="center">
+  <a href="https://github.com/qiqi-owo/RW-mod-Starbreach/releases/latest">
+    <img alt="Downloads" src="https://img.shields.io/github/downloads/qiqi-owo/RW-mod-Starbreach/total.svg?style=flat-square&color=2da44e&logo=github">
+  </a>
+  <br>
+  <a href="https://github.com/qiqi-owo/RW-mod-Starbreach/issues">
+    <img alt="Issues" src="https://img.shields.io/github/issues-raw/qiqi-owo/RW-mod-Starbreach?style=flat-square&color=orange&logo=github">
+  </a>
+  <a href="https://github.com/qiqi-owo/RW-mod-Starbreach/releases/latest">
+    <img alt="Release" src="https://img.shields.io/github/v/release/qiqi-owo/RW-mod-Starbreach?style=flat-square&color=blue&logo=github">
+  </a>
+</div>
+
+<p align="center">🇨🇳 <a href="./README.md">简体中文</a> | 🇺🇸 English</p>
 
 ## Introduction
 
@@ -17,7 +31,12 @@ Adds a large number of units, mechanics, maps, game modes, and more.
 |---|---|
 | Rusted Warfare 1.15p11+ | Go to [Latest Release](https://github.com/qiqi-owo/RW-mod-Starbreach/releases/latest) |
 
-[![Changelog](https://img.shields.io/badge/Changelog-00BF96?style=social&logo=github&logoColor=808080)](https://github.com/qiqi-owo/RW-mod-Starbreach/releases/tag/changelog)
+[![Changelog](https://img.shields.io/badge/更新日志-00BF96?style=social&logo=github&logoColor=808080)](https://github.com/qiqi-owo/RW-mod-Starbreach/releases/tag/changelog)
+
+### If you have trouble downloading, try:
+
+- [Mirror 1](https://ghproxy.link/)
+- [Mirror 2](https://ghproxy.net/)
 
 ## Installation
 
