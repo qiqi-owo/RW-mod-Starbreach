@@ -3,7 +3,7 @@
 <p align="center">铁锈战争 Mod | 群星之争 Starbreach</p>
 
 <div align="center">
-  <img alt="Starbreach Logo" src="./assets/logo.png" width="120">
+  <img alt="Starbreach Logo" src="./assets/Logo.png" width="120">
 </div>
 
 <div align="center">
