@@ -68,7 +68,7 @@ This mod provides APIs and tutorials for creating add-on mods.
 This mod uses a custom license and is **not** a standard open-source license. See [LICENSE](LICENSE.md) for the full terms.
 
 - **Distribution**: Free redistribution is allowed, but **selling for profit is prohibited**.
-- **Code, effects/animations, sound effects**: You are welcome to use them. Attribution is appreciated but not required.
+- **Code, effects/animations**: You are welcome to use them. Attribution is appreciated but not required.
 - **Unit and turret sprites**: Except for a few public assets, do not use them without the author's permission.
 - **Vanilla assets**: About one quarter of the units in this mod are based on extended/modified vanilla content. Vanilla assets are copyrighted by the game's developer.
 - **Maps**: Provided by the Starbreach author or other volunteers, and collectively owned by Starbreach. Unauthorized use, copying, modification, redistribution, or commercial use is prohibited. Author information can be found in the map info.
